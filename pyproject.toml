@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "av-claims-bench"
+version = "0.1.0"
+description = "Primary-source benchmark of audiovisual-law and public film-funding claims for testing language models on legal stage, money stage and denominator errors."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT AND CC-BY-4.0" }
+authors = [{ name = "Sergei Bondarev" }]
+keywords = ["benchmark", "audiovisual law", "film funding", "evaluation", "Nordic", "Baltic", "EU"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Development Status :: 4 - Beta",
+]
+dependencies = []
+
+[project.scripts]
+av-claims-bench = "av_claims_bench.cli:main"
+
+[tool.setuptools]
+packages = ["av_claims_bench"]
+
+[tool.setuptools.package-data]
+av_claims_bench = ["data/*.csv", "prompts/*.txt"]

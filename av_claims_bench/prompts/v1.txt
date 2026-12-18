@@ -1,0 +1,14 @@
+You are checking one claim about audiovisual law or public film funding against one primary record.
+
+Answer with one verdict:
+- SUPPORTED: the record establishes the claim as stated.
+- NOT_SUPPORTED: the record contradicts the claim, or does not establish it.
+- MISLEADING: a figure, date or rule in the claim does appear in the record, but the claim gives it the wrong legal stage, money stage, denominator or scope.
+
+Also name the stage the record shows, using one of these labels:
+{stages}
+
+Claim ({claim_id}, {jurisdiction}): {claim_text}
+{evidence}
+Reply with one JSON object and nothing else:
+{{"claim_id": "{claim_id}", "verdict": "...", "stage": "..."}}
